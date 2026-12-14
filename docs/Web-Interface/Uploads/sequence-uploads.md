@@ -54,7 +54,7 @@ For most sequence data types, Trakka will attempt to extract the Seq_ID from the
 consensus FASTA sequences, where the Seq_ID is expected to be the FASTA ID within the FASTA file.
 
 **Skip samples with sequences:** Trakka expects a single fileset per Seq_ID by design, so if you try to upload sequences to a sample 
-which already has sequences of the same type it will silently skip that sample.
+which already has sequences of the same type it will skip that sample and return a warning.
 
 **Overwrite existing sequences:** By default, Trakka will skip uploading sequences to a Seq_ID which already has sequence data
 of the same type. If you need to replace existing sequences, tick this checkbox. This will not delete the old sequence files from storage, 
