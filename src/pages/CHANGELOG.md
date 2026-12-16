@@ -8,6 +8,8 @@ Release notes for the Trakka CLI can be found in the [CLI changelog](https://git
 
 ### Changed
 - Sequence upload UI now uses a dropdown menu to determine whether existing samples should be skipped or overwritten when uploading new files.
+### Added
+- Added the ability for administrators to create email announcement. Currently these can target either every user in the system or any combination of individual users, project members and organisation members. 
 
 ## 2026-11-10
 
