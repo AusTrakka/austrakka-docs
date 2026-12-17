@@ -9,6 +9,43 @@ Release notes for the Trakka CLI can be found in the [CLI changelog](https://git
 ## Added
 - Added a new section to the Project Settings page for adding, editing, and deleting project fields.
 
+## 2026-12-16
+
+### Added
+- Added the ability for administrators to create email announcements. Currently these can target either every user 
+in the system or any combination of individual users, project members and organisation members.
+- Events will now be logged when project trees are disabled or re-enabled, and when tree details are changed.
+This is in addition to the existing logging for new tree version updates.
+- Metadata fields can now be explicitly designated as multi-valued or single-valued, to improve enforcement rules 
+during data validation.
+- Trees can now be renamed via a CLI call.
+- Proformas can now be configured so that the set of allowed values for a field is further restricted in the context
+of a specific project or other proforma context.
+- Admin endpoints have been added to query sequence data across the system.
+- Admin capability has been added to delete old dashboard templates from the system.
+
+## 2026-12-01
+
+### Changed
+- The map page will now attempt to select the most appropriate map view for a project based on available data,
+with other maps available to select as alternatives.
+- Sequence upload UI now uses a dropdown menu to determine whether existing samples should be skipped or overwritten
+  when uploading new files.
+- The `Projects` field is now explicitly disallowed from being configured into a project view.
+
+## Fixed
+- Generated Excel proforma templates will now respect the expected field ordering.
+- Fixed an issue where some older logs could not be viewed.
+
+## 2026-11-17
+
+### Added
+- More file extensions are now allowed for sequence file upload (ffn, ffa, and bz2-compressed)
+- New dashboard templates have been added.
+
+### Fixed
+- Fixed an issue where skipped sequence uploads could stop the CLI upload process.
+
 ## 2026-11-10
 
 ### Added
